@@ -1,4 +1,4 @@
-An Autoencoder is composed by two functions of an Autoencoder, the encoder (h = f(x)) and decoder (r = g(h))
+An Autoencoder is composed by two functions, the encoder (h = f(x)) and decoder (r = g(h))
 can be compared to the Principal Component Analysis method for dimensional reduction.
 
 The encoder function takes the original observations and learns new data representations with it's principal characteristics.  
