@@ -1,3 +1,7 @@
+# Package functions
+
+## function count_principal_components
+
 ```Julia 
 count_principal_components(dataset_pca::SVD)::UInt32 
 ```
@@ -9,6 +13,8 @@ Arguments:
 * dataset_pca: the SVD representing the principal component factorization of the dataset matrix (see ``pca`` function).
 
 Returns: the number of components to be selected on dimensional reduction.
+
+## function principal_components
 
 ```Julia  
 principal_components(dataset_pca::SVD, k::UInt32)
@@ -26,6 +32,8 @@ Arguments:
  
 Returns: the principal component Matrix (S * diagonal(U)) of type (Array{Float64, 2}).
 
+## function reduce_dimensionality
+
 ```Julia 
 reduce_dimensionality(dataset_pca::SVD, k::Int32 = 0)::Array{Float64,2}  
 ```
@@ -42,6 +50,8 @@ Arguments:
 
 Returns: The lesser dimension data reconstruction matrix (Array{Float64,2}).
 
+## function pca
+
 ```Julia 
 pca(mat::Array{Float64 ,2})::SVD
 ```
@@ -52,6 +62,8 @@ Args:
 * mat: A matrix (Array{Float64,2}) containing labels as columns and observations as rows. 
 
 Returns: A Julia SVD object containing the decomposition of the correlation matrix.
+
+## function correlation_matrix
 
 ```Julia 
 correlation_matrix(mat::Array{Float64 ,2})::Array{Float64 ,2}    
