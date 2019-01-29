@@ -1,5 +1,15 @@
 # Package functions
 
+1. [count_principal_components](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-count_principal_components)
+
+2. [principal_components](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-principal_components) 
+
+3. [reduce_dimensionality](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-)
+
+4. [pca](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-pca)
+
+5. [correlation_matrix](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-correlation_matrix)
+
 ## function count_principal_components
 
 ```Julia 
