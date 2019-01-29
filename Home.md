@@ -2,7 +2,7 @@ Welcome to the MB wiki!
 
 This package works with Julia 1.0.3 compatible toolchain.
 
-**a version geompack (by the Curricular Unit's teacher [Gonçalo Morais, Phd](http://gnupost.com/gmorais/)) updated to 1.0.3 is used for demonstration purposes on the Ijulia notebooks**
+**A version geompack (by the Curricular Unit's teacher [Gonçalo Morais, Phd](http://gnupost.com/gmorais/)) updated to 1.0.3 is used for demonstration purposes on the Ijulia notebooks.**
 
 ## Index
 
