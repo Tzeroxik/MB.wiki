@@ -1,87 +1,37 @@
 # Index
 
-1. [count_principal_components](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-count_principal_components)
+1. [count_principal_components](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#constructor-AutoEncoder)
 
-2. [principal_components](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-principal_components) 
+2. [principal_components](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-train) 
 
-3. [reduce_dimensionality](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-reduce_dimensionality)
-
-4. [pca](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-pca)
-
-5. [correlation_matrix](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-correlation_matrix)
-
-## function count_principal_components
+## constructor AutoEncoder
 
 ```Julia 
-count_principal_components(dataset_pca::SVD)::UInt32 
+function AutoEncoder(inout_dim::Int64, encoded_size::Int64)::AutoEncoder
 ```
 
-Description: Counts how many columns of the unitary matrix have a norm > 1.
+Description: Creates an instance of ``AutoEncoder``
 
 Arguments:
 
-* dataset_pca: the SVD representing the principal component factorization of the dataset matrix (see ``pca`` function).
+* inout_dim: dimension of the input/output layer.
 
-Returns: the number of components to be selected on dimensional reduction.
+* encoded_size: size of the encoded layer.
 
-## function principal_components
+Returns: An Instance of AutoEncoder
 
-```Julia  
-principal_components(dataset_pca::SVD, k::UInt32)
+## function train 
+
+```Julia 
+function train(autoencoder::AutoEncoder, data::Array{Float,2})::Unit 
 ```
 
-Description: Calculates a principal component matrix, 
-if one wants to reduce the dimension of the original data. 
-This function is used as an internal or if one wants to observe Principal components (to perform dimension reduction see ``reduce_dimensionality``).
+Description: Trains Autoencoder with provided dataset
 
 Arguments:
 
-* dataset_pca: the SVD representing the principal component factorization of the dataset matrix (see ``pca`` function).
+* autoencoder: autoencoder object to train
 
-* k a positive integer.
- 
-Returns: the principal component Matrix (S * diagonal(U)) of type (Array{Float64, 2}).
+* data: training dataset
 
-## function reduce_dimensionality
-
-```Julia 
-reduce_dimensionality(dataset_pca::SVD, k::Int32 = 0)::Array{Float64,2}  
-```
-
-Description: Calculate the lower dimension dataset matrix. if k = 0 (or one isn't provided) 
-calculates the number of components select on the PCA
-is determined by calling the function ``count_principal_components``.
-
-Arguments:
-
-* dataset_pca: the SVD representing the principal component factorization of the dataset matrix (see ``pca`` function).
-
-* k: a non-negative integer (Optional argument).
-
-Returns: The lesser dimension data reconstruction matrix (Array{Float64,2}).
-
-## function pca
-
-```Julia 
-pca(mat::Array{Float64 ,2})::SVD
-```
-Description: calculates the principal components matrix of a dataset.
-
-Args: 
-
-* mat: A matrix (Array{Float64,2}) containing labels as columns and observations as rows. 
-
-Returns: A Julia SVD object containing the decomposition of the correlation matrix.
-
-## function correlation_matrix
-
-```Julia 
-correlation_matrix(mat::Array{Float64 ,2})::Array{Float64 ,2}    
-```
-Description: calculates the principal components matrix of a dataset.
-
-Args: 
-
-* mat: A matrix (Array{Float64,2}) containing labels as columns and observations as rows. 
-
-Returns: The covariance matrix (Array{Float64,2}) with the same dimension of ``mat``.
+Returns: Unit 
