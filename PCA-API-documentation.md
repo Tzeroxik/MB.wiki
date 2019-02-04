@@ -1,4 +1,4 @@
-# PCA
+# Index
 
 1. [count_principal_components](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-count_principal_components)
 
