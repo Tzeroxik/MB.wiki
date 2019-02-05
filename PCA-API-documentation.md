@@ -1,14 +1,14 @@
 # Index
 
-1. [count_principal_components](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-count_principal_components)
+1. [count_principal_components](https://github.com/Tzeroxik/MB/wiki/PCA-API-documentation#function-count_principal_components)
 
-2. [principal_components](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-principal_components) 
+2. [principal_components](https://github.com/Tzeroxik/MB/wiki/PCA-API-documentation#function-principal_components) 
 
-3. [reduce_dimensionality](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-reduce_dimensionality)
+3. [reduce_dimensionality](https://github.com/Tzeroxik/MB/wiki/PCA-API-documentation#function-reduce_dimensionality)
 
-4. [pca](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-pca)
+4. [pca](https://github.com/Tzeroxik/MB/wiki/PCA-API-documentation#function-pca)
 
-5. [correlation_matrix](https://github.com/Tzeroxik/MB/wiki/Package-Documentation#function-correlation_matrix)
+5. [correlation_matrix](https://github.com/Tzeroxik/MB/wiki/PCA-API-documentation#function-correlation_matrix)
 
 ## function count_principal_components
 
