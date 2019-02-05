@@ -1,8 +1,8 @@
 # Index
 
-1. [count_principal_components](https://github.com/Tzeroxik/MB/wiki/AutoEncoders-API-documentation#constructor-AutoEncoder)
+1. [AutoEncoder](https://github.com/Tzeroxik/MB/wiki/AutoEncoders-API-documentation#constructor-AutoEncoder)
 
-2. [principal_components](https://github.com/Tzeroxik/MB/wiki/AutoEncoders-API-documentation#function-train) 
+2. [train](https://github.com/Tzeroxik/MB/wiki/AutoEncoders-API-documentation#function-train) 
 
 ## constructor AutoEncoder
 
