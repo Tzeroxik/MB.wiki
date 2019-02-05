@@ -7,7 +7,7 @@
 ## constructor AutoEncoder
 
 ```Julia 
-function AutoEncoder(inout_dim::Int64, encoded_size::Int64)::AutoEncoder
+AutoEncoder(inout_dim::Int64, encoded_size::Int64)::AutoEncoder
 ```
 
 Description: Creates an instance of ``AutoEncoder``
@@ -23,7 +23,7 @@ Returns: An Instance of AutoEncoder
 ## function train 
 
 ```Julia 
-function train(autoencoder::AutoEncoder, data::Array{Float,2})::Unit 
+train(autoencoder::AutoEncoder, data::Array{Float,2})::Unit 
 ```
 
 Description: Trains Autoencoder with provided dataset
