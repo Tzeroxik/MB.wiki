@@ -23,7 +23,7 @@ Returns: An Instance of AutoEncoder
 ## function train 
 
 ```Julia 
-train(autoencoder::AutoEncoder, data::Array{Float,2}, nepochs::Int64)::Unit
+train(autoencoder::AutoEncoder, data::Array{Float,2}, nepochs=10::Int64)
 ```
 
 Description: Trains Autoencoder with provided dataset
@@ -35,5 +35,3 @@ Arguments:
 * data: training dataset
 
 * nepochs: number of epochs to train (this parameter is optional with a default value of 10)
-
-Returns: Unit 
