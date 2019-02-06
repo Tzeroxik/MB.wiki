@@ -3,7 +3,7 @@ can be compared to the Principal Component Analysis method for dimensional reduc
 
 The encoder function takes the original observations and learns new data representations with it's principal characteristics.  
 A generic form of the PCA works as a Single Value Decomposition (SVD) of the 
-dataset's the correlation matrix (or the normalized covariance matrix),
+dataset's correlation matrix (or the normalized covariance matrix),
 selecting the first k components (k being the new dimension of the principal component dataset)
 and then multiplying those reduced factors.
 
