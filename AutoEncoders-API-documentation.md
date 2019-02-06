@@ -23,7 +23,7 @@ Returns: An Instance of AutoEncoder
 ## function train 
 
 ```Julia 
-train(autoencoder::AutoEncoder, data::Array{Float,2}, nepochs=10::Int64)
+train(autoencoder::AutoEncoder, data, nepochs=10::Int64)
 ```
 
 Description: Trains Autoencoder with provided dataset
