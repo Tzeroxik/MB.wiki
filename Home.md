@@ -26,7 +26,7 @@ Afterwards we use PCA to find the component with highest variance, that componen
 The autoencoder toy model is done by training the autoencoder with noisy (28x28 dimension) MNIST images,
 and a 32 encoder size, then reproducing denoized versions of other MNIST images.
 
-### Results with better resolution
+### Results with better resolution (Original / Denoized)
 
 <img src="https://i.imgur.com/ONkDHPj.png"><img/>
 
