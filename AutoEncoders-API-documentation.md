@@ -23,6 +23,9 @@ Returns: An Instance of AutoEncoder
 ## function train 
 
 ```Julia 
+train(autoencoder::AutoEncoder, data::Array{Float,2}, nepochs::Int32)::Unit
+
+# overload: default value for nepochs = 10
 train(autoencoder::AutoEncoder, data::Array{Float,2})::Unit 
 ```
 
@@ -33,5 +36,7 @@ Arguments:
 * autoencoder: autoencoder object to train
 
 * data: training dataset
+
+* nepochs: number of epochs to train
 
 Returns: Unit 
