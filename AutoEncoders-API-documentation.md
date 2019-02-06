@@ -24,9 +24,6 @@ Returns: An Instance of AutoEncoder
 
 ```Julia 
 train(autoencoder::AutoEncoder, data::Array{Float,2}, nepochs::Int32)::Unit
-
-# overload: default value for nepochs = 10
-train(autoencoder::AutoEncoder, data::Array{Float,2})::Unit 
 ```
 
 Description: Trains Autoencoder with provided dataset
