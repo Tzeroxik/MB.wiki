@@ -10,3 +10,6 @@ This package works with Julia 1.0.3 compatible toolchain.
 
 * [Autoencoder relation to Principal Component Analysis](https://github.com/Tzeroxik/MB/wiki/Autoencoder-relation-to-Principal-Component-Analysis)
 
+## Examples 
+
+Examples for this project located in [jupyter notebooks](https://github.com/Tzeroxik/MB/tree/master/jupyter-notebooks)
